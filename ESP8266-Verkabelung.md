@@ -1,4 +1,4 @@
-## Verkabelung des E-paper Displays
+# E-paper Displays
 VCC -> 3.3V
 GND -> GND
 DIN -> D7(GPIO 17)
@@ -8,5 +8,5 @@ DC -> D3(GPIO 0)
 RST -> D6(GPIO 12)
 BUSY -> D2(GPIO 4)
 
-## Verkabelung Sleep mode
+# Sleep mode
 D0(GPIO16) -> RST(RESET)
