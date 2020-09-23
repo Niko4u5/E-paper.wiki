@@ -7,3 +7,5 @@ ESP8266 board (NodeMCU)
 [E-Paper library](https://github.com/ZinggJM/GxEPD)
 
 MQTT Client: PubSubClient
+
+Renderer: Adafruit GFX
