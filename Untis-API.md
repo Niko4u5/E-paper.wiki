@@ -42,3 +42,8 @@ The first three lines define some variables which are storing dates/times in the
 The fourth line gets the room with ID 1.
 
 The last two lines print the timetable of that room from **monday** to **friday**
+
+```python
+room = s.rooms().filter(name="2.312")[0]
+```
+Saves the room with the name "2.312" in the variable room.
