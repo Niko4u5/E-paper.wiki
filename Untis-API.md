@@ -33,8 +33,8 @@ This also works for schoolyears, students, teachers & **klassen** (classes)
     monday = today - datetime.timedelta(days=today.weekday())
     friday = monday + datetime.timedelta(days=4)
 
-    klasse = s.rooms().filter(id=1)[0]  # schoolclass #1
-    tt = s.timetable(room=klasse, start=monday, end=friday)
+    room = s.rooms().filter(id=1)[0]  # schoolclass #1
+    tt = s.timetable(room=room, start=monday, end=friday)
     print(tt)
 ```
 The first three lines define some variables which are storing dates/times in the right format.
