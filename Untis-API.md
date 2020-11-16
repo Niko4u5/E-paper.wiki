@@ -43,6 +43,8 @@ The fourth line gets the room with ID 1.
 
 The last two lines print the timetable of that room from **monday** to **friday**
 
+# filter
+
 ```python
 room = s.rooms().filter(name="2.312")[0]
 ```
